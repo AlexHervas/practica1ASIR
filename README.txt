@@ -1,0 +1,1 @@
+Inicializado el repositorio, he creado el archivo README.txt, hago el primer commit.
